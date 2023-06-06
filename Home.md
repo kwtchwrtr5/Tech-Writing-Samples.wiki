@@ -1,9 +1,7 @@
 
 # Table of Contents
-1. [My Topic Title](#My-Topic-Title)
+1. [My Topic Title](#Heading-1)
 2. [My topic subtitle](#my-topic-subtitle)
-
-# Heading 1
 
 Here is my text.
 
