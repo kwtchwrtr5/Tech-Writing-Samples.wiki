@@ -16,6 +16,8 @@ Here is my text.
 
 ## Heading 2
 
+###This is a long title for a place to link to!
+
 ### Heading 3
 
 Welcome to the Tech-Writing-Samples wiki!
